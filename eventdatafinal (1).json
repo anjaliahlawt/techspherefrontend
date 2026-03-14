@@ -1,0 +1,1929 @@
+[
+  {
+    "_id": {
+      "$oid": "67e3d5393087cd1ed352b7c3"
+    },
+    "type": "hackathon",
+    "location": "New York, USA",
+    "name": "Cyber Security Challenge",
+    "description": "Defend against cyber threats! Test your skills in penetration testing, cryptography, and network security.",
+    "start": {
+      "$date": "2025-06-10T09:00:00.000Z"
+    },
+    "duration": 48,
+    "prize": 15000,
+    "image_bg": "https://example.com/event-bg.jpg",
+    "image_url": "/assets/events/event1.svg",
+    "eventMoreDetails": {
+      "eventOverview": {
+        "image": "/assets/eventDetails/event1.svg",
+        "heading": "Cyber Security Challenge",
+        "subtitle": "Showcase your ethical hacking skills and tackle real-world cyber threats!",
+        "button": "Paid",
+        "subdetails": [
+          {
+            "label": "Mode",
+            "value": "Offline",
+            "_id": {
+              "$oid": "67e3d5393087cd1ed352b7c5"
+            }
+          },
+          {
+            "label": "Start",
+            "value": "June 10, 2025",
+            "_id": {
+              "$oid": "67e3d5393087cd1ed352b7c6"
+            }
+          },
+          {
+            "label": "Duration",
+            "value": "48 hours",
+            "_id": {
+              "$oid": "67e3d5393087cd1ed352b7c7"
+            }
+          },
+          {
+            "label": "Prize Pool",
+            "value": "$15,000 + Internship Offers",
+            "_id": {
+              "$oid": "67e3d5393087cd1ed352b7c8"
+            }
+          },
+          {
+            "label": "Hosted by",
+            "value": "Cyber Defense League",
+            "_id": {
+              "$oid": "67e3d5393087cd1ed352b7c9"
+            }
+          },
+          {
+            "label": "Contact",
+            "value": "events@cyberdefense.com",
+            "_id": {
+              "$oid": "67e3d5393087cd1ed352b7ca"
+            }
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": 0,
+          "heading": "Eligibility",
+          "text": ["Cybersecurity Enthusiasts", "Students", "Ethical Hackers"],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d5393087cd1ed352b7cb"
+          }
+        },
+        {
+          "id": 1,
+          "heading": "Timeline",
+          "text": [],
+          "days": [
+            {
+              "Day 1": [
+                "9:00 AM - Opening Ceremony & Keynote",
+                "11:00 AM - Capture The Flag (CTF) Challenge Begins"
+              ]
+            },
+            {
+              "Day 2": [
+                "10:00 AM - Cybersecurity Workshop",
+                "5:00 PM - Final Submissions"
+              ]
+            },
+            {
+              "Day 3": ["10:00 AM - Winner Announcement & Prizes"]
+            }
+          ],
+          "_id": {
+            "$oid": "67e3d5393087cd1ed352b7cc"
+          }
+        },
+        {
+          "id": 2,
+          "heading": "Details",
+          "text": [
+            {
+              "About the Hackathon": [
+                "A 48-hour challenge focusing on ethical hacking, network security, and cryptography."
+              ]
+            },
+            {
+              "Themes & Focus Areas": [
+                "Penetration Testing",
+                "Secure Coding",
+                "Incident Response"
+              ]
+            },
+            {
+              "Prizes & Rewards": [
+                "1st Prize: $15,000 + Internship Offers",
+                "2nd Prize: $7,000 + Security Certifications",
+                "Special Mention: $3,000 + Swag Kits"
+              ]
+            }
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d5393087cd1ed352b7cd"
+          }
+        },
+        {
+          "id": 3,
+          "heading": "Speaker Info",
+          "text": [],
+          "days": [],
+          "imgSrc": "/src/assets/detailpage/speakerImgSrc.svg",
+          "title": "Alice Carter (Head of Security, CyberSafe Inc.)",
+          "subTitle": "Topic: 'Future of Ethical Hacking'",
+          "_id": {
+            "$oid": "67e3d5393087cd1ed352b7ce"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "67e3d5393087cd1ed352b7c4"
+      },
+      "createdAt": {
+        "$date": "2025-03-26T10:21:45.403Z"
+      },
+      "updatedAt": {
+        "$date": "2025-03-26T10:21:45.403Z"
+      }
+    },
+    "registration": [
+      {
+        "title": "Full Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5393087cd1ed352b7cf"
+        }
+      },
+      {
+        "title": "Email Address",
+        "type": "email",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5393087cd1ed352b7d0"
+        }
+      },
+      {
+        "title": "Phone Number",
+        "type": "number",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5393087cd1ed352b7d1"
+        }
+      },
+      {
+        "title": "University/Company",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5393087cd1ed352b7d2"
+        }
+      },
+      {
+        "title": "Team Name",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5393087cd1ed352b7d3"
+        }
+      }
+    ],
+    "registered": [],
+    "createdAt": {
+      "$date": "2025-03-26T10:21:45.404Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-26T10:21:45.404Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "67e3d5943087cd1ed352b897"
+    },
+    "type": "webinar",
+    "location": "Online",
+    "name": "Blockchain Revolution Summit",
+    "description": "Dive deep into decentralized finance, NFTs, and blockchain applications with top industry experts.",
+    "start": {
+      "$date": "2025-07-15T15:00:00.000Z"
+    },
+    "duration": 2,
+    "prize": 0,
+    "image_bg": "https://example.com/event-bg.jpg",
+    "image_url": "/assets/events/event2.svg",
+    "eventMoreDetails": {
+      "eventOverview": {
+        "image": "/assets/eventDetails/event2.svg",
+        "heading": "Blockchain Revolution Summit",
+        "subtitle": "Unravel the power of blockchain technology with global leaders.",
+        "button": "Free",
+        "subdetails": [
+          {
+            "label": "Mode",
+            "value": "Online",
+            "_id": {
+              "$oid": "67e3d5943087cd1ed352b899"
+            }
+          },
+          {
+            "label": "Start",
+            "value": "July 15, 2025",
+            "_id": {
+              "$oid": "67e3d5943087cd1ed352b89a"
+            }
+          },
+          {
+            "label": "Duration",
+            "value": "3 hours",
+            "_id": {
+              "$oid": "67e3d5943087cd1ed352b89b"
+            }
+          },
+          {
+            "label": "Prize Pool",
+            "value": "Free",
+            "_id": {
+              "$oid": "67e3d5943087cd1ed352b89c"
+            }
+          },
+          {
+            "label": "Hosted by",
+            "value": "Crypto World",
+            "_id": {
+              "$oid": "67e3d5943087cd1ed352b89d"
+            }
+          },
+          {
+            "label": "Contact",
+            "value": "events@cryptoworld.com",
+            "_id": {
+              "$oid": "67e3d5943087cd1ed352b89e"
+            }
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": 0,
+          "heading": "Eligibility",
+          "text": ["Blockchain Developers", "Crypto Enthusiasts", "Investors"],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d5943087cd1ed352b89f"
+          }
+        },
+        {
+          "id": 1,
+          "heading": "Timeline",
+          "text": [],
+          "days": [
+            {
+              "Day 1": [
+                "3:00 PM - Keynote: 'The Future of DeFi'",
+                "4:00 PM - Panel: 'NFTs Beyond Art'",
+                "5:00 PM - AMA with Blockchain Experts"
+              ]
+            }
+          ],
+          "_id": {
+            "$oid": "67e3d5943087cd1ed352b8a0"
+          }
+        },
+        {
+          "id": 2,
+          "heading": "Details",
+          "text": [
+            {
+              "About the Summit": [
+                "A 3-hour online webinar discussing the latest trends in blockchain, NFTs, and DeFi."
+              ]
+            },
+            {
+              "Key Topics": [
+                "Decentralized Finance",
+                "Smart Contracts",
+                "Crypto Regulations"
+              ]
+            }
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d5943087cd1ed352b8a1"
+          }
+        },
+        {
+          "id": 3,
+          "heading": "Speaker Info",
+          "text": [],
+          "days": [],
+          "imgSrc": "/src/assets/detailpage/speakerImgSrc.svg",
+          "title": "Michael Reyes (CEO, CryptoVision)",
+          "subTitle": "Topic: 'How Blockchain is Changing the Financial Industry'",
+          "_id": {
+            "$oid": "67e3d5943087cd1ed352b8a2"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "67e3d5943087cd1ed352b898"
+      },
+      "createdAt": {
+        "$date": "2025-03-26T10:23:16.807Z"
+      },
+      "updatedAt": {
+        "$date": "2025-03-26T10:23:16.807Z"
+      }
+    },
+    "registration": [
+      {
+        "title": "Full Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5943087cd1ed352b8a3"
+        }
+      },
+      {
+        "title": "Email Address",
+        "type": "email",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5943087cd1ed352b8a4"
+        }
+      },
+      {
+        "title": "Phone Number",
+        "type": "number",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5943087cd1ed352b8a5"
+        }
+      },
+      {
+        "title": "Company Name",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5943087cd1ed352b8a6"
+        }
+      }
+    ],
+    "registered": [],
+    "createdAt": {
+      "$date": "2025-03-26T10:23:16.809Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-26T10:23:16.809Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "67e3d5b93087cd1ed352b8aa"
+    },
+    "type": "hackathon",
+    "location": "London, UK",
+    "name": "Data Science Innovation Challenge",
+    "description": "Leverage the power of data! Solve real-world problems using advanced data science and analytics techniques.",
+    "start": {
+      "$date": "2025-08-05T08:00:00.000Z"
+    },
+    "duration": 48,
+    "prize": 12000,
+    "image_bg": "https://example.com/event-bg.jpg",
+    "image_url": "/assets/events/event3.svg",
+    "eventMoreDetails": {
+      "eventOverview": {
+        "image": "/assets/eventDetails/event3.svg",
+        "heading": "Data Science Innovation Challenge",
+        "subtitle": "Turn raw data into actionable insights and innovative solutions.",
+        "button": "Paid",
+        "subdetails": [
+          {
+            "label": "Mode",
+            "value": "Offline",
+            "_id": {
+              "$oid": "67e3d5b93087cd1ed352b8ac"
+            }
+          },
+          {
+            "label": "Start",
+            "value": "August 5, 2025",
+            "_id": {
+              "$oid": "67e3d5b93087cd1ed352b8ad"
+            }
+          },
+          {
+            "label": "Duration",
+            "value": "48 hours",
+            "_id": {
+              "$oid": "67e3d5b93087cd1ed352b8ae"
+            }
+          },
+          {
+            "label": "Prize Pool",
+            "value": "$10,000 + Job Opportunities",
+            "_id": {
+              "$oid": "67e3d5b93087cd1ed352b8af"
+            }
+          },
+          {
+            "label": "Hosted by",
+            "value": "DataVision",
+            "_id": {
+              "$oid": "67e3d5b93087cd1ed352b8b0"
+            }
+          },
+          {
+            "label": "Contact",
+            "value": "events@datavision.com",
+            "_id": {
+              "$oid": "67e3d5b93087cd1ed352b8b1"
+            }
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": 0,
+          "heading": "Eligibility",
+          "text": ["Data Scientists", "Machine Learning Engineers", "Students"],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d5b93087cd1ed352b8b2"
+          }
+        },
+        {
+          "id": 1,
+          "heading": "Timeline",
+          "text": [],
+          "days": [
+            {
+              "Day 1": [
+                "8:00 AM - Opening Ceremony & Problem Statements",
+                "10:00 AM - Team Formation & Data Exploration",
+                "2:00 PM - Coding & Model Development Begins"
+              ]
+            },
+            {
+              "Day 2": [
+                "9:00 AM - Midway Progress Check",
+                "3:00 PM - Data Visualization & Storytelling Workshop"
+              ]
+            },
+            {
+              "Day 3": [
+                "8:00 AM - Submission Deadline",
+                "1:00 PM - Presentations & Judging",
+                "5:00 PM - Winner Announcement"
+              ]
+            }
+          ],
+          "_id": {
+            "$oid": "67e3d5b93087cd1ed352b8b3"
+          }
+        },
+        {
+          "id": 2,
+          "heading": "Details",
+          "text": [
+            {
+              "About the Hackathon": [
+                "A 48-hour competition where participants use real-world datasets to solve pressing challenges in various industries."
+              ]
+            },
+            {
+              "Themes & Focus Areas": [
+                "Predictive Analytics",
+                "Deep Learning",
+                "Natural Language Processing",
+                "Big Data & Cloud Computing"
+              ]
+            },
+            {
+              "Prizes & Rewards": [
+                "1st Prize: $10,000 + Job Opportunities",
+                "2nd Prize: $5,000 + Internship Offers",
+                "Special Mention: $2,500 + Swag Kits"
+              ]
+            }
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d5b93087cd1ed352b8b4"
+          }
+        },
+        {
+          "id": 3,
+          "heading": "Speaker Info",
+          "text": [],
+          "days": [],
+          "imgSrc": "/src/assets/detailpage/speakerImgSrc.svg",
+          "title": "Dr. Samantha Lee (Lead Data Scientist, AI Insights)",
+          "subTitle": "Topic: 'The Future of AI & Data Science'",
+          "_id": {
+            "$oid": "67e3d5b93087cd1ed352b8b5"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "67e3d5b93087cd1ed352b8ab"
+      },
+      "createdAt": {
+        "$date": "2025-03-26T10:23:53.954Z"
+      },
+      "updatedAt": {
+        "$date": "2025-03-26T10:23:53.954Z"
+      }
+    },
+    "registration": [
+      {
+        "title": "Full Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5b93087cd1ed352b8b6"
+        }
+      },
+      {
+        "title": "Email Address",
+        "type": "email",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5b93087cd1ed352b8b7"
+        }
+      },
+      {
+        "title": "Phone Number",
+        "type": "number",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5b93087cd1ed352b8b8"
+        }
+      },
+      {
+        "title": "Team Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5b93087cd1ed352b8b9"
+        }
+      },
+      {
+        "title": "Team Member 1",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5b93087cd1ed352b8ba"
+        }
+      },
+      {
+        "title": "Team Member 2",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5b93087cd1ed352b8bb"
+        }
+      },
+      {
+        "title": "Team Member 3",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5b93087cd1ed352b8bc"
+        }
+      }
+    ],
+    "registered": [],
+    "createdAt": {
+      "$date": "2025-03-26T10:23:53.954Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-26T10:23:53.954Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "67e3d5fc3087cd1ed352b950"
+    },
+    "type": "webinar",
+    "location": "Online",
+    "name": "Cybersecurity Defenders Bootcamp",
+    "description": "Test your ethical hacking skills! Compete in a Capture The Flag (CTF) challenge to secure digital systems.",
+    "start": {
+      "$date": "2025-09-12T09:00:00.000Z"
+    },
+    "duration": 57,
+    "prize": 18000,
+    "image_bg": "https://example.com/event-bg.jpg",
+    "image_url": "/assets/events/event4.svg",
+    "eventMoreDetails": {
+      "eventOverview": {
+        "image": "/assets/eventDetails/event4.svg",
+        "heading": "Cybersecurity Defenders Bootcamp",
+        "subtitle": "Join the ultimate ethical hacking challenge and protect the digital world!",
+        "button": "Paid",
+        "subdetails": [
+          {
+            "label": "Mode",
+            "value": "Online",
+            "_id": {
+              "$oid": "67e3d5fc3087cd1ed352b952"
+            }
+          },
+          {
+            "label": "Start",
+            "value": "September 12, 2025",
+            "_id": {
+              "$oid": "67e3d5fc3087cd1ed352b953"
+            }
+          },
+          {
+            "label": "Duration",
+            "value": "24 hours",
+            "_id": {
+              "$oid": "67e3d5fc3087cd1ed352b954"
+            }
+          },
+          {
+            "label": "Prize Pool",
+            "value": "Free Certification + $5,000",
+            "_id": {
+              "$oid": "67e3d5fc3087cd1ed352b955"
+            }
+          },
+          {
+            "label": "Hosted by",
+            "value": "CyberSec Alliance",
+            "_id": {
+              "$oid": "67e3d5fc3087cd1ed352b956"
+            }
+          },
+          {
+            "label": "Contact",
+            "value": "events@cybersecalliance.com",
+            "_id": {
+              "$oid": "67e3d5fc3087cd1ed352b957"
+            }
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": 0,
+          "heading": "Eligibility",
+          "text": ["Cybersecurity Enthusiasts", "Ethical Hackers", "Students"],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d5fc3087cd1ed352b958"
+          }
+        },
+        {
+          "id": 1,
+          "heading": "Timeline",
+          "text": [],
+          "days": [
+            {
+              "Day 1": [
+                "9:00 AM - Opening Ceremony & Challenge Briefing",
+                "10:00 AM - Capture The Flag (CTF) Begins",
+                "4:00 PM - Midway Check-In & Expert Talk"
+              ]
+            },
+            {
+              "Day 2": [
+                "9:00 AM - Final CTF Challenges",
+                "12:00 PM - Submission Deadline",
+                "2:00 PM - Winner Announcement & Closing Ceremony"
+              ]
+            }
+          ],
+          "_id": {
+            "$oid": "67e3d5fc3087cd1ed352b959"
+          }
+        },
+        {
+          "id": 2,
+          "heading": "Details",
+          "text": [
+            {
+              "About the Bootcamp": [
+                "A 24-hour event where participants test their cybersecurity skills in real-world attack and defense scenarios."
+              ]
+            },
+            {
+              "Key Challenges": [
+                "Web Exploitation",
+                "Reverse Engineering",
+                "Forensics & Malware Analysis",
+                "Cryptography"
+              ]
+            },
+            {
+              "Prizes & Rewards": [
+                "1st Prize: $5,000 + Free Certification",
+                "2nd Prize: $2,500 + Exclusive Cybersecurity Toolkit",
+                "Special Mention: $1,000 + Swag Kits"
+              ]
+            }
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d5fc3087cd1ed352b95a"
+          }
+        },
+        {
+          "id": 3,
+          "heading": "Speaker Info",
+          "text": [],
+          "days": [],
+          "imgSrc": "/src/assets/detailpage/speakerImgSrc.svg",
+          "title": "Alex Carter (CTO, SecureTech Solutions)",
+          "subTitle": "Topic: 'Building a Career in Ethical Hacking'",
+          "_id": {
+            "$oid": "67e3d5fc3087cd1ed352b95b"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "67e3d5fc3087cd1ed352b951"
+      },
+      "createdAt": {
+        "$date": "2025-03-26T10:25:00.564Z"
+      },
+      "updatedAt": {
+        "$date": "2025-03-26T10:25:00.564Z"
+      }
+    },
+    "registration": [
+      {
+        "title": "Full Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5fc3087cd1ed352b95c"
+        }
+      },
+      {
+        "title": "Email Address",
+        "type": "email",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5fc3087cd1ed352b95d"
+        }
+      },
+      {
+        "title": "Phone Number",
+        "type": "number",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5fc3087cd1ed352b95e"
+        }
+      },
+      {
+        "title": "Experience Level",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5fc3087cd1ed352b95f"
+        }
+      },
+      {
+        "title": "Specialization (if any)",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d5fc3087cd1ed352b960"
+        }
+      }
+    ],
+    "registered": [],
+    "createdAt": {
+      "$date": "2025-03-26T10:25:00.564Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-26T10:25:00.564Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "67e3d63f3087cd1ed352b964"
+    },
+    "type": "workshop",
+    "location": "Tokyo, Japan",
+    "name": "Global Robotics Challenge",
+    "description": "Compete in an intense robotics battle! Build and program robots to complete real-world tasks.",
+    "start": {
+      "$date": "2025-10-05T08:00:00.000Z"
+    },
+    "duration": 4,
+    "prize": 5000,
+    "image_bg": "https://example.com/event-bg.jpg",
+    "image_url": "/assets/events/event5.svg",
+    "eventMoreDetails": {
+      "eventOverview": {
+        "image": "/assets/eventDetails/event5.svg",
+        "heading": "Global Robotics Challenge",
+        "subtitle": "Build, code, and compete in the world’s top robotics showdown!",
+        "button": "Paid",
+        "subdetails": [
+          {
+            "label": "Mode",
+            "value": "Offline",
+            "_id": {
+              "$oid": "67e3d63f3087cd1ed352b966"
+            }
+          },
+          {
+            "label": "Start",
+            "value": "October 5, 2025",
+            "_id": {
+              "$oid": "67e3d63f3087cd1ed352b967"
+            }
+          },
+          {
+            "label": "Duration",
+            "value": "3 days",
+            "_id": {
+              "$oid": "67e3d63f3087cd1ed352b968"
+            }
+          },
+          {
+            "label": "Prize Pool",
+            "value": "$15,000 + Trophies",
+            "_id": {
+              "$oid": "67e3d63f3087cd1ed352b969"
+            }
+          },
+          {
+            "label": "Hosted by",
+            "value": "International Robotics League",
+            "_id": {
+              "$oid": "67e3d63f3087cd1ed352b96a"
+            }
+          },
+          {
+            "label": "Contact",
+            "value": "events@roboticsleague.com",
+            "_id": {
+              "$oid": "67e3d63f3087cd1ed352b96b"
+            }
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": 0,
+          "heading": "Eligibility",
+          "text": [
+            "Engineering Students",
+            "Tech Enthusiasts",
+            "Robotics Developers"
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d63f3087cd1ed352b96c"
+          }
+        },
+        {
+          "id": 1,
+          "heading": "Timeline",
+          "text": [],
+          "days": [
+            {
+              "Day 1": [
+                "8:00 AM - Registration & Team Introduction",
+                "10:00 AM - Robot Design & Assembly",
+                "3:00 PM - Initial Testing & Debugging"
+              ]
+            },
+            {
+              "Day 2": [
+                "9:00 AM - Obstacle Course Challenge",
+                "1:00 PM - AI & Automation Round",
+                "5:00 PM - Mid-Challenge Review"
+              ]
+            },
+            {
+              "Day 3": [
+                "10:00 AM - Final Competition Rounds",
+                "2:00 PM - Award Ceremony & Closing Remarks"
+              ]
+            }
+          ],
+          "_id": {
+            "$oid": "67e3d63f3087cd1ed352b96d"
+          }
+        },
+        {
+          "id": 2,
+          "heading": "Details",
+          "text": [
+            {
+              "About the Challenge": [
+                "The Global Robotics Challenge is a 3-day event where participants design, build, and program robots to complete various challenges."
+              ]
+            },
+            {
+              "Key Focus Areas": [
+                "Autonomous Navigation",
+                "AI & Machine Learning Integration",
+                "Mechanical Design & Hardware Implementation"
+              ]
+            },
+            {
+              "Prizes & Rewards": [
+                "1st Prize: $15,000 + Championship Trophy",
+                "2nd Prize: $7,500 + Robotics Kits",
+                "Special Mention: $3,000 + Tech Swag"
+              ]
+            }
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d63f3087cd1ed352b96e"
+          }
+        },
+        {
+          "id": 3,
+          "heading": "Speaker Info",
+          "text": [],
+          "days": [],
+          "imgSrc": "/src/assets/detailpage/speakerImgSrc.svg",
+          "title": "Dr. Hiroshi Tanaka (Head of Robotics, Tokyo Tech)",
+          "subTitle": "Topic: 'The Future of Robotics in Industry 4.0'",
+          "_id": {
+            "$oid": "67e3d63f3087cd1ed352b96f"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "67e3d63f3087cd1ed352b965"
+      },
+      "createdAt": {
+        "$date": "2025-03-26T10:26:07.697Z"
+      },
+      "updatedAt": {
+        "$date": "2025-03-26T10:26:07.697Z"
+      }
+    },
+    "registration": [
+      {
+        "title": "Full Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d63f3087cd1ed352b970"
+        }
+      },
+      {
+        "title": "Email Address",
+        "type": "email",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d63f3087cd1ed352b971"
+        }
+      },
+      {
+        "title": "Phone Number",
+        "type": "number",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d63f3087cd1ed352b972"
+        }
+      },
+      {
+        "title": "University/Organization",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d63f3087cd1ed352b973"
+        }
+      },
+      {
+        "title": "Team Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d63f3087cd1ed352b974"
+        }
+      },
+      {
+        "title": "Team Member 1",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d63f3087cd1ed352b975"
+        }
+      },
+      {
+        "title": "Team Member 2",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d63f3087cd1ed352b976"
+        }
+      },
+      {
+        "title": "Team Member 3",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d63f3087cd1ed352b977"
+        }
+      }
+    ],
+    "registered": [],
+    "createdAt": {
+      "$date": "2025-03-26T10:26:07.698Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-26T10:26:07.698Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "67e3d6593087cd1ed352b979"
+    },
+    "type": "workshop",
+    "location": "Online",
+    "name": "Cyber Security Summit 2025",
+    "description": "Learn from top security experts on how to safeguard digital assets in an era of cyber threats.",
+    "start": {
+      "$date": "2025-11-12T09:00:00.000Z"
+    },
+    "duration": 48,
+    "prize": 0,
+    "image_bg": "https://example.com/event-bg.jpg",
+    "image_url": "/assets/events/event6.svg",
+    "eventMoreDetails": {
+      "eventOverview": {
+        "image": "/assets/eventDetails/event6.svg",
+        "heading": "Cyber Security Summit 2025",
+        "subtitle": "Stay ahead of cyber threats with insights from industry leaders.",
+        "button": "Free",
+        "subdetails": [
+          {
+            "label": "Mode",
+            "value": "Online",
+            "_id": {
+              "$oid": "67e3d6593087cd1ed352b97b"
+            }
+          },
+          {
+            "label": "Start",
+            "value": "November 12, 2025",
+            "_id": {
+              "$oid": "67e3d6593087cd1ed352b97c"
+            }
+          },
+          {
+            "label": "Duration",
+            "value": "2 days",
+            "_id": {
+              "$oid": "67e3d6593087cd1ed352b97d"
+            }
+          },
+          {
+            "label": "Prize Pool",
+            "value": "Free",
+            "_id": {
+              "$oid": "67e3d6593087cd1ed352b97e"
+            }
+          },
+          {
+            "label": "Hosted by",
+            "value": "Global Cyber Security Alliance",
+            "_id": {
+              "$oid": "67e3d6593087cd1ed352b97f"
+            }
+          },
+          {
+            "label": "Contact",
+            "value": "events@cyberalliance.com",
+            "_id": {
+              "$oid": "67e3d6593087cd1ed352b980"
+            }
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": 0,
+          "heading": "Eligibility",
+          "text": ["Cyber Security Professionals", "IT Experts", "Students"],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d6593087cd1ed352b981"
+          }
+        },
+        {
+          "id": 1,
+          "heading": "Timeline",
+          "text": [],
+          "days": [
+            {
+              "Day 1": [
+                "9:00 AM - Opening Keynote: 'Cyber Threats in 2025'",
+                "11:00 AM - Panel Discussion: 'Best Practices in Cyber Defense'",
+                "2:00 PM - Workshop: 'Penetration Testing for Beginners'"
+              ]
+            },
+            {
+              "Day 2": [
+                "10:00 AM - Expert Session: 'AI in Cyber Security'",
+                "1:00 PM - Live Hacking Demonstration",
+                "3:00 PM - Closing Panel & Q&A"
+              ]
+            }
+          ],
+          "_id": {
+            "$oid": "67e3d6593087cd1ed352b982"
+          }
+        },
+        {
+          "id": 2,
+          "heading": "Details",
+          "text": [
+            {
+              "About the Summit": [
+                "A global event featuring top cyber security experts discussing the latest trends, threats, and strategies."
+              ]
+            },
+            {
+              "Key Topics": [
+                "Ransomware Prevention",
+                "Cloud Security",
+                "Zero Trust Architecture",
+                "AI & Machine Learning in Security"
+              ]
+            }
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d6593087cd1ed352b983"
+          }
+        },
+        {
+          "id": 3,
+          "heading": "Speaker Info",
+          "text": [],
+          "days": [],
+          "imgSrc": "/src/assets/detailpage/speakerImgSrc.svg",
+          "title": "Lisa Carter (Chief Security Officer, SecureNet)",
+          "subTitle": "Topic: 'Future of Cyber Security in a Digital World'",
+          "_id": {
+            "$oid": "67e3d6593087cd1ed352b984"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "67e3d6593087cd1ed352b97a"
+      },
+      "createdAt": {
+        "$date": "2025-03-26T10:26:33.027Z"
+      },
+      "updatedAt": {
+        "$date": "2025-03-26T10:26:33.027Z"
+      }
+    },
+    "registration": [
+      {
+        "title": "Full Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6593087cd1ed352b985"
+        }
+      },
+      {
+        "title": "Email Address",
+        "type": "email",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6593087cd1ed352b986"
+        }
+      },
+      {
+        "title": "Phone Number",
+        "type": "number",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6593087cd1ed352b987"
+        }
+      },
+      {
+        "title": "Company/Organization",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6593087cd1ed352b988"
+        }
+      },
+      {
+        "title": "Job Title",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6593087cd1ed352b989"
+        }
+      }
+    ],
+    "registered": [],
+    "createdAt": {
+      "$date": "2025-03-26T10:26:33.027Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-26T10:26:33.027Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "67e3d6723087cd1ed352b98b"
+    },
+    "type": "conference",
+    "location": "Berlin, Germany",
+    "name": "GreenTech Innovation Hackathon",
+    "description": "Develop sustainable technology solutions to combat climate change and promote eco-friendly innovations.",
+    "start": {
+      "$date": "2025-12-05T10:00:00.000Z"
+    },
+    "duration": 36,
+    "prize": 10000,
+    "image_bg": "https://example.com/event-bg.jpg",
+    "image_url": "/assets/events/event7.svg",
+    "eventMoreDetails": {
+      "eventOverview": {
+        "image": "/assets/eventDetails/event7.svg",
+        "heading": "GreenTech Innovation Hackathon",
+        "subtitle": "Drive sustainability with your tech skills and creative solutions.",
+        "button": "Paid",
+        "subdetails": [
+          {
+            "label": "Mode",
+            "value": "Offline",
+            "_id": {
+              "$oid": "67e3d6723087cd1ed352b98d"
+            }
+          },
+          {
+            "label": "Start",
+            "value": "December 5, 2025",
+            "_id": {
+              "$oid": "67e3d6723087cd1ed352b98e"
+            }
+          },
+          {
+            "label": "Duration",
+            "value": "48 hours",
+            "_id": {
+              "$oid": "67e3d6723087cd1ed352b98f"
+            }
+          },
+          {
+            "label": "Prize Pool",
+            "value": "$15,000 + Startup Grants",
+            "_id": {
+              "$oid": "67e3d6723087cd1ed352b990"
+            }
+          },
+          {
+            "label": "Hosted by",
+            "value": "GreenTech Global",
+            "_id": {
+              "$oid": "67e3d6723087cd1ed352b991"
+            }
+          },
+          {
+            "label": "Contact",
+            "value": "events@greentechglobal.com",
+            "_id": {
+              "$oid": "67e3d6723087cd1ed352b992"
+            }
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": 0,
+          "heading": "Eligibility",
+          "text": [
+            "Software Developers",
+            "Environmental Scientists",
+            "Startups",
+            "Students"
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d6723087cd1ed352b993"
+          }
+        },
+        {
+          "id": 1,
+          "heading": "Timeline",
+          "text": [],
+          "days": [
+            {
+              "Day 1": [
+                "10:00 AM - Opening Ceremony & Keynote Speech",
+                "12:00 PM - Team Formation & Problem Statements",
+                "2:00 PM - Coding Begins"
+              ]
+            },
+            {
+              "Day 2": [
+                "9:00 AM - Mentor Check-ins",
+                "3:00 PM - Workshop: 'AI in Sustainable Energy'",
+                "6:00 PM - Prototype Reviews & Feedback"
+              ]
+            },
+            {
+              "Day 3": [
+                "9:00 AM - Submission Deadline",
+                "11:00 AM - Final Presentations",
+                "3:00 PM - Winner Announcement & Awards"
+              ]
+            }
+          ],
+          "_id": {
+            "$oid": "67e3d6723087cd1ed352b994"
+          }
+        },
+        {
+          "id": 2,
+          "heading": "Details",
+          "text": [
+            {
+              "About the Hackathon": [
+                "An opportunity to create solutions that promote sustainability using cutting-edge technology."
+              ]
+            },
+            {
+              "Themes & Focus Areas": [
+                "Renewable Energy",
+                "Waste Management Solutions",
+                "Smart Agriculture",
+                "Eco-friendly AI Solutions"
+              ]
+            },
+            {
+              "Prizes & Rewards": [
+                "1st Prize: $15,000 + Incubation Support",
+                "2nd Prize: $7,000 + GreenTech Tools",
+                "Special Recognition: $3,000 + Mentorship Program"
+              ]
+            }
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d6723087cd1ed352b995"
+          }
+        },
+        {
+          "id": 3,
+          "heading": "Speaker Info",
+          "text": [],
+          "days": [],
+          "imgSrc": "/src/assets/detailpage/speakerImgSrc.svg",
+          "title": "Dr. Robert Lang (Sustainability Expert, GreenTech Ventures)",
+          "subTitle": "Topic: 'Tech for a Greener Future'",
+          "_id": {
+            "$oid": "67e3d6723087cd1ed352b996"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "67e3d6723087cd1ed352b98c"
+      },
+      "createdAt": {
+        "$date": "2025-03-26T10:26:58.986Z"
+      },
+      "updatedAt": {
+        "$date": "2025-03-26T10:26:58.986Z"
+      }
+    },
+    "registration": [
+      {
+        "title": "Full Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6723087cd1ed352b997"
+        }
+      },
+      {
+        "title": "Email Address",
+        "type": "email",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6723087cd1ed352b998"
+        }
+      },
+      {
+        "title": "Phone Number",
+        "type": "number",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6723087cd1ed352b999"
+        }
+      },
+      {
+        "title": "Team Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6723087cd1ed352b99a"
+        }
+      },
+      {
+        "title": "Team Member 1",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6723087cd1ed352b99b"
+        }
+      },
+      {
+        "title": "Team Member 2",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6723087cd1ed352b99c"
+        }
+      },
+      {
+        "title": "Team Member 3",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6723087cd1ed352b99d"
+        }
+      }
+    ],
+    "registered": [],
+    "createdAt": {
+      "$date": "2025-03-26T10:26:58.986Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-26T10:26:58.986Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "67e3d6863087cd1ed352b99f"
+    },
+    "type": "conference",
+    "location": "Online",
+    "name": "Cybersecurity Resilience Webinar",
+    "description": "Learn about the latest cybersecurity threats, strategies, and best practices from industry experts.",
+    "start": {
+      "$date": "2025-12-15T14:00:00.000Z"
+    },
+    "duration": 57,
+    "prize": 18000,
+    "image_bg": "https://example.com/event-bg.jpg",
+    "image_url": "/assets/events/event8.svg",
+    "eventMoreDetails": {
+      "eventOverview": {
+        "image": "/assets/eventDetails/event8.svg",
+        "heading": "Cybersecurity Resilience Webinar",
+        "subtitle": "Protect your digital assets with insights from top security professionals.",
+        "button": "Free",
+        "subdetails": [
+          {
+            "label": "Mode",
+            "value": "Online",
+            "_id": {
+              "$oid": "67e3d6863087cd1ed352b9a1"
+            }
+          },
+          {
+            "label": "Start",
+            "value": "December 15, 2025",
+            "_id": {
+              "$oid": "67e3d6863087cd1ed352b9a2"
+            }
+          },
+          {
+            "label": "Duration",
+            "value": "4 hours",
+            "_id": {
+              "$oid": "67e3d6863087cd1ed352b9a3"
+            }
+          },
+          {
+            "label": "Prize Pool",
+            "value": "Free Certification",
+            "_id": {
+              "$oid": "67e3d6863087cd1ed352b9a4"
+            }
+          },
+          {
+            "label": "Hosted by",
+            "value": "CyberSecure Global",
+            "_id": {
+              "$oid": "67e3d6863087cd1ed352b9a5"
+            }
+          },
+          {
+            "label": "Contact",
+            "value": "events@cybersecureglobal.com",
+            "_id": {
+              "$oid": "67e3d6863087cd1ed352b9a6"
+            }
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": 0,
+          "heading": "Eligibility",
+          "text": [
+            "IT Professionals",
+            "Security Analysts",
+            "Developers",
+            "Students"
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d6863087cd1ed352b9a7"
+          }
+        },
+        {
+          "id": 1,
+          "heading": "Timeline",
+          "text": [],
+          "days": [
+            {
+              "Day 1": [
+                "2:00 PM - Welcome & Introduction",
+                "2:30 PM - Keynote: 'State of Cybersecurity in 2025'",
+                "3:30 PM - Panel Discussion: 'Defensive Strategies Against Cyber Threats'",
+                "4:30 PM - Live Demo: 'Hands-on Ethical Hacking'",
+                "5:30 PM - Q&A Session with Experts"
+              ]
+            }
+          ],
+          "_id": {
+            "$oid": "67e3d6863087cd1ed352b9a8"
+          }
+        },
+        {
+          "id": 2,
+          "heading": "Details",
+          "text": [
+            {
+              "About the Webinar": [
+                "A 4-hour deep dive into cybersecurity trends, best practices, and real-world case studies."
+              ]
+            },
+            {
+              "Key Topics": [
+                "Threat Intelligence & Risk Management",
+                "Incident Response & Recovery",
+                "Ethical Hacking Techniques",
+                "Zero Trust Security Framework"
+              ]
+            }
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d6863087cd1ed352b9a9"
+          }
+        },
+        {
+          "id": 3,
+          "heading": "Speaker Info",
+          "text": [],
+          "days": [],
+          "imgSrc": "/src/assets/detailpage/speakerImgSrc.svg",
+          "title": "Sophia Carter (Chief Security Officer, CyberShield Inc.)",
+          "subTitle": "Topic: 'Cyber Resilience in a Digital Age'",
+          "_id": {
+            "$oid": "67e3d6863087cd1ed352b9aa"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "67e3d6863087cd1ed352b9a0"
+      },
+      "createdAt": {
+        "$date": "2025-03-26T10:27:18.571Z"
+      },
+      "updatedAt": {
+        "$date": "2025-03-26T10:27:18.571Z"
+      }
+    },
+    "registration": [
+      {
+        "title": "Full Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6863087cd1ed352b9ab"
+        }
+      },
+      {
+        "title": "Email Address",
+        "type": "email",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6863087cd1ed352b9ac"
+        }
+      },
+      {
+        "title": "Phone Number",
+        "type": "number",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6863087cd1ed352b9ad"
+        }
+      },
+      {
+        "title": "Company Name",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6863087cd1ed352b9ae"
+        }
+      },
+      {
+        "title": "Position",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6863087cd1ed352b9af"
+        }
+      }
+    ],
+    "registered": [],
+    "createdAt": {
+      "$date": "2025-03-26T10:27:18.571Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-26T10:27:18.571Z"
+    },
+    "__v": 0
+  },
+  {
+    "_id": {
+      "$oid": "67e3d6963087cd1ed352b9b1"
+    },
+    "type": "webinar",
+    "location": "New York, USA",
+    "name": "Blockchain Future Summit",
+    "description": "Explore the latest trends in blockchain technology and its impact on various industries.",
+    "start": {
+      "$date": "2026-01-20T09:00:00.000Z"
+    },
+    "duration": 4,
+    "prize": 9000,
+    "image_bg": "https://example.com/event-bg.jpg",
+    "image_url": "/assets/events/event9.svg",
+    "eventMoreDetails": {
+      "eventOverview": {
+        "image": "/assets/eventDetails/event9.svg",
+        "heading": "Blockchain Future Summit",
+        "subtitle": "Discover the potential of blockchain in finance, healthcare, and beyond.",
+        "button": "Free",
+        "subdetails": [
+          {
+            "label": "Mode",
+            "value": "Offline",
+            "_id": {
+              "$oid": "67e3d6963087cd1ed352b9b3"
+            }
+          },
+          {
+            "label": "Start",
+            "value": "January 20, 2026",
+            "_id": {
+              "$oid": "67e3d6963087cd1ed352b9b4"
+            }
+          },
+          {
+            "label": "Duration",
+            "value": "6 hours",
+            "_id": {
+              "$oid": "67e3d6963087cd1ed352b9b5"
+            }
+          },
+          {
+            "label": "Prize Pool",
+            "value": "Free Entry & Networking Opportunity",
+            "_id": {
+              "$oid": "67e3d6963087cd1ed352b9b6"
+            }
+          },
+          {
+            "label": "Hosted by",
+            "value": "Global Blockchain Alliance",
+            "_id": {
+              "$oid": "67e3d6963087cd1ed352b9b7"
+            }
+          },
+          {
+            "label": "Contact",
+            "value": "events@blockchainalliance.com",
+            "_id": {
+              "$oid": "67e3d6963087cd1ed352b9b8"
+            }
+          }
+        ]
+      },
+      "details": [
+        {
+          "id": 0,
+          "heading": "Eligibility",
+          "text": [
+            "Developers",
+            "Investors",
+            "Blockchain Enthusiasts",
+            "Students"
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d6963087cd1ed352b9b9"
+          }
+        },
+        {
+          "id": 1,
+          "heading": "Timeline",
+          "text": [],
+          "days": [
+            {
+              "Day 1": [
+                "9:00 AM - Opening Keynote: 'Blockchain in 2030'",
+                "10:00 AM - Panel Discussion: 'DeFi vs Traditional Finance'",
+                "11:30 AM - Workshop: 'Smart Contract Development'",
+                "1:00 PM - Lunch & Networking",
+                "2:00 PM - Fireside Chat: 'NFTs & Digital Ownership'",
+                "3:30 PM - Closing Remarks & Future Outlook"
+              ]
+            }
+          ],
+          "_id": {
+            "$oid": "67e3d6963087cd1ed352b9ba"
+          }
+        },
+        {
+          "id": 2,
+          "heading": "Details",
+          "text": [
+            {
+              "About the Summit": [
+                "A 6-hour event featuring leading blockchain experts discussing real-world applications and emerging trends."
+              ]
+            },
+            {
+              "Key Topics": [
+                "Decentralized Finance (DeFi)",
+                "Smart Contracts & Security",
+                "Blockchain in Healthcare",
+                "NFTs & the Future of Digital Ownership"
+              ]
+            }
+          ],
+          "days": [],
+          "_id": {
+            "$oid": "67e3d6963087cd1ed352b9bb"
+          }
+        },
+        {
+          "id": 3,
+          "heading": "Speaker Info",
+          "text": [],
+          "days": [],
+          "imgSrc": "/src/assets/detailpage/speakerImgSrc.svg",
+          "title": "Michael Chen (CTO, Decentral Labs)",
+          "subTitle": "Topic: 'The Future of Smart Contracts & Web3'",
+          "_id": {
+            "$oid": "67e3d6963087cd1ed352b9bc"
+          }
+        }
+      ],
+      "_id": {
+        "$oid": "67e3d6963087cd1ed352b9b2"
+      },
+      "createdAt": {
+        "$date": "2025-03-26T10:27:34.696Z"
+      },
+      "updatedAt": {
+        "$date": "2025-03-26T10:27:34.696Z"
+      }
+    },
+    "registration": [
+      {
+        "title": "Full Name",
+        "type": "text",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6963087cd1ed352b9bd"
+        }
+      },
+      {
+        "title": "Email Address",
+        "type": "email",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6963087cd1ed352b9be"
+        }
+      },
+      {
+        "title": "Phone Number",
+        "type": "number",
+        "isRequired": true,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6963087cd1ed352b9bf"
+        }
+      },
+      {
+        "title": "Company Name",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6963087cd1ed352b9c0"
+        }
+      },
+      {
+        "title": "Position",
+        "type": "text",
+        "isRequired": false,
+        "options": [],
+        "_id": {
+          "$oid": "67e3d6963087cd1ed352b9c1"
+        }
+      }
+    ],
+    "registered": [],
+    "createdAt": {
+      "$date": "2025-03-26T10:27:34.697Z"
+    },
+    "updatedAt": {
+      "$date": "2025-03-26T10:27:34.697Z"
+    },
+    "__v": 0
+  }
+]
